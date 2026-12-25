@@ -7,6 +7,9 @@ from handlers.start import rt as start
 from handlers.help import rt as help
 from handlers.kuchuk import rt as kuchuk
 from handlers.mushuk import rt as mushuk
+from handlers.tekshir import rt as tekshir
+from handlers.user import rt as user
+from handlers.soat import rt as soat
 dp = Dispatcher()
 
 async def main() -> None:
@@ -17,6 +20,9 @@ async def main() -> None:
         help,
         kuchuk,
         mushuk,
+        tekshir,
+        user,
+        soat,
     )
     await dp.start_polling(bot)
 
